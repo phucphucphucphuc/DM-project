@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Java compilation
+*.class
+
+# OS generated files
+Thumbs.db
+.DS_Store
